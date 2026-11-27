@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login &amp; Galeria de Fotos</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section id="login-view" class="view login-view" aria-labelledby="login-title">
+      <form id="login-form" class="login-card" novalidate>
+        <div class="brand-mark" aria-hidden="true">LP</div>
+        <p class="eyebrow">Galeria fotográfica</p>
+        <h1 id="login-title">Bem-vindo</h1>
+        <p class="subtitle">Entre com seus dados de acesso.</p>
+
+        <label for="username">Usuário</label>
+        <input id="username" name="username" type="text" autocomplete="username" placeholder="Digite seu usuário">
+
+        <label for="password">Senha</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Digite sua senha">
+
+        <p id="login-message" class="message" role="alert" aria-live="polite"></p>
+        <button id="login-button" class="primary-button" type="submit">Entrar</button>
+
+        <div class="test-data">
+          <strong>Acesso de teste</strong>
+          <span>Usuário: Bret</span>
+          <span>Senha: Sincere@april.biz</span>
+        </div>
+      </form>
+    </section>
+
+    <section id="gallery-view" class="view gallery-view hidden" aria-labelledby="gallery-title">
+      <header class="gallery-header">
+        <div>
+          <p class="eyebrow">Coleção</p>
+          <h1 id="gallery-title">Galeria de fotos</h1>
+        </div>
+        <button id="logout-button" class="secondary-button" type="button">Sair</button>
+      </header>
+
+      <div id="gallery-status" class="status-message" role="status" aria-live="polite">
+        Carregando fotos...
+      </div>
+      <div id="photo-grid" class="photo-grid hidden"></div>
+
+      <article id="photo-detail" class="photo-detail hidden" aria-live="polite">
+        <button id="back-button" class="back-button" type="button" aria-label="Voltar para a lista">
+          ← Voltar à lista
+        </button>
+        <h2 id="detail-title"></h2>
+        <img id="detail-image" src="" alt="">
+      </article>
+    </section>
+  </main>
+
+  <script src="app/app.js"></script>
+</body>
+</html>
